@@ -1,0 +1,475 @@
+add new data for Facemill:
+
+Find Tool Type
+Facemill (2)
+
+Find Tool Diameter
+80
+
+Tool
+SPKT140523TN-M14 MP2050
+
+Holder
+R220.21-0080-SP14.7A
+
+
+
+Material
+S12 Titanium, medium alloyed, (α+β)
+
+Operation
+Face milling
+
+Family
+High Feed SP - Insert Size 14
+
+Cutting diameter, Ø
+80 mm
+
+Corner radius, R
+4 mm
+
+Number of flutes, Z
+7
+
+Max ap (APMXS), CL
+1.8 mm
+
+Total length, OAL
+50 mm
+
+Stickout length, P (mm)
+[50 - 50]
+50
+
+
+* for this facemill, P is fixed due to head screwed into the arbor.
+
+
+
+
+
+
+
+Add cutting parameters data:
+
+Ø80 Default:
+
+Adjust parameters
+Depth of cut calculation
+
+Depth of cut
+Desired depth of cut (ap)[0.442 - 1.80]
+1.5
+mm
+Radial engagement calculation
+
+Radial engagement
+Desired radial engagement (ae)[0.80 - 40.6]
+24.0
+mm
+Desired feed/tooth[0.689 - 1.22]
+1.0
+mm/tooth
+Desired cutting speed[32.8 - 76.7]
+60
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Number of passes (ap)	1
+Depth of cut (ap)	1.5 mm
+Number of passes (ae)	1
+Radial engagement (ae)	24.0 mm
+Radial engagement as % of DCX	30.0 %
+Feed/tooth	1.0 mm/tooth
+Cutting speed	60 m/min
+Working diameter (Dw)	72.5 mm
+Cutting speed at Dw	60 m/min
+Cutting speed at DC	47.2 m/min
+Cutting speed at DCX	66.2 m/min
+Coolant media	Emulsion
+RPM	264 rev/min
+Feed speed	1850 mm/min
+Estimated tool life	26.3 min
+Effective engagement time	5.4 min
+Metal removal rate (Q)	66.4 cm³/min
+
+
+
+
+
+
+
+
+Other limits:
+
+
+
+Adjust parameters
+Depth of cut calculation
+
+Depth of cut
+Desired depth of cut (ap)[0.442 - 1.80]
+.442
+mm
+Radial engagement calculation
+
+Radial engagement
+Desired radial engagement (ae)[0.80 - 57]
+51.0
+mm
+Desired feed/tooth[0.702 - 1.24]
+1.0
+mm/tooth
+Desired cutting speed[30.3 - 70.9]
+46
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Number of passes (ap)	1
+Depth of cut (ap)	0.442 mm
+Number of passes (ae)	1
+Radial engagement (ae)	51.0 mm
+Radial engagement as % of DCX	64.0 %
+Feed/tooth	1.0 mm/tooth
+Cutting speed	46.0 m/min
+Working diameter (Dw)	61.5 mm
+Cutting speed at Dw	46.0 m/min
+Cutting speed at DC	42.6 m/min
+Cutting speed at DCX	59.7 m/min
+Coolant media	Emulsion
+RPM	238 rev/min
+Feed speed	1670 mm/min
+Estimated tool life	30.5 min
+Effective engagement time	11.3 min
+Metal removal rate (Q)	37.5 cm³/min
+
+
+
+
+
+
+
+Adjust parameters
+Depth of cut calculation
+
+Depth of cut
+Desired depth of cut (ap)[0.442 - 1.80]
+1.79
+mm
+Radial engagement calculation
+
+Radial engagement
+Desired radial engagement (ae)[0.80 - 1.01]
+0.80
+mm
+Desired feed/tooth[1.97 - 3.50]
+2.8
+mm/tooth
+Desired cutting speed[39.3 - 91.8]
+90
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Number of passes (ap)	1
+Depth of cut (ap)	1.79 mm
+Number of passes (ae)	1
+Radial engagement (ae)	0.80 mm
+Radial engagement as % of DCX	1.00 %
+Feed/tooth	2.8 mm/tooth
+Cutting speed	90 m/min
+Working diameter (Dw)	75.5 mm
+Cutting speed at Dw	90 m/min
+Cutting speed at DC	68 m/min
+Cutting speed at DCX	95.4 m/min
+Coolant media	Emulsion
+RPM	380 rev/min
+Feed speed	7450 mm/min
+Estimated tool life	28.9 min
+Effective engagement time	2.2 min
+Metal removal rate (Q)	10.6 cm³/min
+
+
+
+
+
+Adjust parameters
+Depth of cut calculation
+
+Depth of cut
+Desired depth of cut (ap)[0.442 - 1.80]
+.442
+mm
+Radial engagement calculation
+
+Radial engagement
+Desired radial engagement (ae)[0.80 - 57]
+.8
+mm
+Desired feed/tooth[2.11 - 3.74]
+3.0
+mm/tooth
+Desired cutting speed[36.8 - 86.1]
+85
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Number of passes (ap)	1
+Depth of cut (ap)	0.442 mm
+Number of passes (ae)	1
+Radial engagement (ae)	0.80 mm
+Radial engagement as % of DCX	1.00 %
+Feed/tooth	3.0 mm/tooth
+Cutting speed	85 m/min
+Working diameter (Dw)	61.5 mm
+Cutting speed at Dw	85 m/min
+Cutting speed at DC	78.7 m/min
+Cutting speed at DCX	110 m/min
+Coolant media	Emulsion
+RPM	440 rev/min
+Feed speed	9230 mm/min
+Estimated tool life	28.1 min
+Effective engagement time	2.1 min
+Metal removal rate (Q)	3.26 cm³/min
+
+
+
+
+
+
+Adjust parameters
+Depth of cut calculation
+
+Depth of cut
+Desired depth of cut (ap)[0.442 - 1.80]
+.442
+mm
+Radial engagement calculation
+
+Radial engagement
+Desired radial engagement (ae)[0.80 - 57]
+57
+mm
+Desired feed/tooth[0.702 - 1.24]
+1.0
+mm/tooth
+Desired cutting speed[30.6 - 71.4]
+45
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Number of passes (ap)	1
+Depth of cut (ap)	0.442 mm
+Number of passes (ae)	1
+Radial engagement (ae)	57 mm
+Radial engagement as % of DCX	71.0 %
+Feed/tooth	1.0 mm/tooth
+Cutting speed	45 m/min
+Working diameter (Dw)	61.5 mm
+Cutting speed at Dw	45 m/min
+Cutting speed at DC	41.6 m/min
+Cutting speed at DCX	58.4 m/min
+Coolant media	Emulsion
+RPM	233 rev/min
+Feed speed	1630 mm/min
+Estimated tool life	29.6 min
+Effective engagement time	12.7 min
+Metal removal rate (Q)	41.0 cm³/min
+
+
+
+
+
+
+
+
+
+Adjust parameters
+Depth of cut calculation
+
+Depth of cut
+Desired depth of cut (ap)[0.442 - 1.80]
+.5
+mm
+Radial engagement calculation
+
+Radial engagement
+Desired radial engagement (ae)[0.80 - 57]
+5
+mm
+Desired feed/tooth[1.3 - 2.36]
+1.9
+mm/tooth
+Desired cutting speed[32.8 - 76.6]
+70
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Number of passes (ap)	1
+Depth of cut (ap)	0.50 mm
+Number of passes (ae)	1
+Radial engagement (ae)	5.0 mm
+Radial engagement as % of DCX	6.25 %
+Feed/tooth	1.90 mm/tooth
+Cutting speed	70 m/min
+Working diameter (Dw)	62.0 mm
+Cutting speed at Dw	70 m/min
+Cutting speed at DC	64.2 m/min
+Cutting speed at DCX	90.1 m/min
+Coolant media	Emulsion
+RPM	359 rev/min
+Feed speed	4770 mm/min
+Estimated tool life	31.0 min
+Effective engagement time	2.9 min
+Metal removal rate (Q)	11.9 cm³/min
+
+
+
+
+
+
+
+Adjust parameters
+Depth of cut calculation
+
+Depth of cut
+Desired depth of cut (ap)[0.442 - 1.80]
+.442
+mm
+Radial engagement calculation
+
+Radial engagement
+Desired radial engagement (ae)[0.80 - 57]
+.8
+mm
+Desired feed/tooth[2.11 - 3.74]
+2.11
+mm/tooth
+Desired cutting speed[40 - 93.4]
+90
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Number of passes (ap)	1
+Depth of cut (ap)	0.442 mm
+Number of passes (ae)	1
+Radial engagement (ae)	0.80 mm
+Radial engagement as % of DCX	1.00 %
+Feed/tooth	2.11 mm/tooth
+Cutting speed	90 m/min
+Working diameter (Dw)	61.5 mm
+Cutting speed at Dw	90 m/min
+Cutting speed at DC	83.3 m/min
+Cutting speed at DCX	116 m/min
+Coolant media	Emulsion
+RPM	465 rev/min
+Feed speed	6870 mm/min
+Estimated tool life	31.0 min
+Effective engagement time	2.3 min
+Metal removal rate (Q)	2.43 cm³/min
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

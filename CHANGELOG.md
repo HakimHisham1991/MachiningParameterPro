@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.6.1] - 2026-12-22
+
+### Fixed
+- Corrected the Ø32 facemill `LPKT09T420TR-M13 MP2050` family to High Feed 2 - Insert Size 09 and cutting length (CL / APMXS) to 1.8 mm.
+
+## [0.6.0] - 2026-12-22
+
+### Added
+- Added the Ø32 high feed facemill `LPKT09T420TR-M13 MP2050` on holder `R217.21-1632.RE-LP09.3A` for S12 titanium face milling, with fixed stickout 35 mm, CL 1.5 mm, and the supplied Seco limit rows.
+- Added 32 mm to **Find Tool Diameter**. **Find Tool Type** now counts 3 facemills.
+
+## [0.5.0] - 2026-12-22
+
+### Added
+- Added the Ø80 high feed facemill `SPKT140523TN-M14 MP2050` on holder `R220.21-0080-SP14.7A` for S12 titanium face milling, with fixed stickout 50 mm, Z 7, and the supplied Seco limit rows.
+- Added 80 mm to **Find Tool Diameter**. **Find Tool Type** now counts 2 facemills.
+
+### Changed
+- When two tools share the same code, the **Tool** list adds the diameter so the Ø52 and Ø80 facemills stay distinct.
+
 ## [0.4.0] - 2026-12-22
 
 ### Added

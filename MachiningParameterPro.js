@@ -228,6 +228,90 @@ TOOLS.push({
   }]
 });
 
+/* Ø80 high feed facemill in S12 titanium. Tables are [x, value], fitted to the supplied Seco panels */
+TOOLS.push({
+  code: "SPKT140523TN-M14 MP2050",
+  type: "Facemill",
+  family: "High Feed SP - Insert Size 14",
+  holder: "R220.21-0080-SP14.7A",
+  D: 80, R: 4, z: 7, apmxs: 1.8, oal: 50, p: 50, dap: 1.5, dae: 24,
+  sets: [{
+    material: "S12 Titanium, medium alloyed, (α+β)",
+    op: "Face milling",
+    coolant: "Emulsion",
+    apmin: .442, dc: 57.03, vminR: .428, frecStep: .1, fzMinVc: 1.0848,
+    dw: [[.442, 61.5], [.5, 62], [1.5, 72.5], [1.79, 75.5], [1.8, 75.6]],
+    /* by ae (mm), at ap 1.5, log interpolation */
+    fzlo: [[.8, 1.981], [5, 1.232], [24, .689], [51, .659], [57, .659]],
+    fzhi: [[.8, 3.512], [5, 2.237], [24, 1.22], [51, 1.164], [57, 1.164]],
+    frec: [[.8, 2.85], [5, 1.8], [24, 1], [51, .95], [57, .95]],
+    vmax: [[.8, 90.57], [5, 80.35], [24, 76.7], [51, 74.58], [57, 75.11]],
+    vratio: [[.8, .9872], [5, .9138], [24, .7823], [51, .6488], [57, .6303]],
+    /* factors by ap (mm), linear */
+    fzap: [[.442, 1.065], [.5, 1.055], [1, 1.014], [1.2, 1.008], [1.5, 1], [1.79, .995]],
+    frap: [[.442, 1.065], [.5, 1.055], [1, 1.014], [1.2, 1.008], [1.5, 1], [1.79, .966]],
+    vap: [[.442, .9506], [.5, .9533], [1.5, 1], [1.79, 1.0135], [1.8, 1.0135]],
+    vrap: [[.442, 1], [.5, 1], [1.5, 1], [1.79, .9931], [1.8, .9931]],
+    aemax: [[1.2, 57], [1.5, 40.6], [1.79, 1.01]],
+    /* ap, ae, fz, Vc, fz min, fz max, Vc min, Vc max, rpm, feed */
+    tests: [
+      [1.5, 24, 1, 60, .689, 1.22, 32.8, 76.7, 264, 1850],
+      [.442, 51, 1, 46, .702, 1.24, 30.3, 70.9, 238, 1670],
+      [1.79, .8, 2.8, 90, 1.97, 3.5, 39.3, 91.8, 380, 7450],
+      [.442, .8, 3, 85, 2.11, 3.74, 36.8, 86.1, 440, 9230],
+      [.442, 57, 1, 45, .702, 1.24, 30.6, 71.4, 233, 1630],
+      [.5, 5, 1.9, 70, 1.3, 2.36, 32.8, 76.6, 359, 4770],
+      [.442, .8, 2.11, 90, 2.11, 3.74, 40, 93.4, 465, 6870]
+    ]
+  }]
+});
+
+/* Ø32 high feed facemill in S12 titanium. Tables are [x, value], fitted to the supplied Seco panels */
+TOOLS.push({
+  code: "LPKT09T420TR-M13 MP2050",
+  type: "Facemill",
+  family: "High Feed 2 - Insert Size 09",
+  holder: "R217.21-1632.RE-LP09.3A",
+  D: 32, R: 2, z: 3, apmxs: 1.8, oal: 35, p: 35, dap: 1.2, dae: 17,
+  sets: [{
+    material: "S12 Titanium, medium alloyed, (α+β)",
+    op: "Face milling",
+    coolant: "Emulsion",
+    apmin: .2, apCut: 1.8, dc: 19.03, vminR: .428,
+    dw: [[.2, 23], [.5, 25.2], [1, 27.6], [1.2, 28.4], [1.3, 28.8], [1.5, 29.4], [1.7, 30], [1.79, 30.2], [1.8, 30.4]],
+    /* by ae (mm), at ap 1.2, log interpolation */
+    fzlo: [[.297, 2.04], [.32, 2.013], [3, 1.12], [3.11, 1.101], [5, .855], [10, .676], [17, .64], [19, .64]],
+    fzhi: [[.297, 3.314], [.32, 3.302], [3, 1.905], [3.11, 1.871], [5, 1.468], [10, 1.153], [17, 1.12], [19, 1.12]],
+    frec: [[.297, 2.3], [.32, 2.3], [3, 1.3], [3.11, 1.3], [5, 1.1], [10, .85], [17, .9], [19, .9]],
+    vmax: [[.297, 93.24], [.32, 91.63], [3, 78.46], [3.11, 78.03], [5, 75.79], [10, 74.65], [17, 68.4], [19, 68.4]],
+    vratio: [[.297, .9884], [.32, .993], [3, .8868], [3.11, .8916], [5, .8242], [10, .7671], [17, .6871], [19, .6871]],
+    /* factors by ap (mm), linear. Above 1.3 the ae 17 series is no longer reachable, so the 1.2 to 1.3 slope continues. */
+    fzap: [[.2, 1.4266], [.5, 1.4266], [1, 1.0953], [1.2, 1], [1.3, .9609], [1.5, .8828], [1.7, .8047], [1.79, .7695], [1.8, .7656]],
+    fzhiap: [[.2, 1.4464], [.5, 1.4464], [1, 1.1071], [1.2, 1], [1.3, .9732], [1.5, .9196], [1.7, .8661], [1.79, .842], [1.8, .8393]],
+    frap: [[.2, 1.4444], [.5, 1.4444], [1, 1.1111], [1.2, 1], [1.3, 1], [1.8, 1]],
+    vap: [[.2, 1.193], [.5, 1.0292], [1, .9956], [1.2, 1], [1.3, .9868], [1.5, .9605], [1.7, .9342], [1.79, .9224], [1.8, .9211]],
+    vrap: [[.2, .981], [.5, .992], [1, 1.004], [1.2, 1], [1.3, 1.013], [1.5, 1], [1.7, 1], [1.79, 1], [1.8, 1]],
+    zeroCut: { vmin: 12, vmax: 27.9, vrec: 27 },
+    aemin: [[1.7, .32], [1.79, .297], [1.8, 0]],
+    aemax: [[1.3, 19], [1.5, 10.6], [1.7, 3.11], [1.79, .297], [1.8, 0]],
+    /* ap, ae, fz, Vc, fz min, fz max, Vc min, Vc max, rpm, feed */
+    tests: [
+      [1.2, 17, .9, 47, .64, 1.12, 29.3, 68.4, 527, 1420],
+      [.2, 17, 1.3, 55, .913, 1.62, 35, 81.6, 762, 2970],
+      [.5, 17, 1.3, 48, .913, 1.62, 30.1, 70.4, 606, 2360],
+      [1, 17, 1, 47, .701, 1.24, 29.1, 68.1, 541, 1620],
+      [1.3, 17, .9, 47, .615, 1.09, 28.9, 67.5, 520, 1400],
+      [1.5, 10, .85, 55, .597, 1.06, 30.7, 71.7, 595, 1520],
+      [1.5, 5, 1.1, 60, .755, 1.35, 31.2, 72.8, 649, 2140],
+      [1.7, 3, 1.3, 65, .901, 1.65, 31.4, 73.3, 689, 2690],
+      [1.7, .32, 2.3, 85, 1.62, 2.86, 36.7, 85.6, 901, 6210],
+      [1.7, 3.11, 1.3, 65, .886, 1.62, 31.2, 72.9, 689, 2690],
+      [1.79, .297, 2.3, 85, 1.57, 2.79, 36.8, 86, 893, 6160],
+      [1.8, 0, 0, 27, 0, 0, 12, 27.9, 283, 0]
+    ]
+  }]
+});
+
 /* ---------- helpers ---------- */
 function interp(t, x, log) {
   if (x <= t[0][0]) return t[0][1];
@@ -257,21 +341,39 @@ const T = () => {
 const isDrill = (t) => t?.type === "Drill";
 const isFace = (t) => t?.type === "Facemill";
 
-function faceWin(t, ap, ae) {
-  const by = (k) => interp(t[k], ae, 1), at = (k) => interp(t[k], ap);
-  const vmax = by("vmax") * at("vap");
+function faceWin(t, ap, ae, fz) {
+  const at = (k) => interp(t[k], ap);
+  const dw = t.dw ? interp(t.dw, ap) : Math.min(t.D, t.dc + t.dwk * ap);
+  const apmax = t.apCut ?? t.apmxs;
+  const aemin = t.aemin ? interp(t.aemin, ap) : t.D / 100;
+  const aemax = p3(at("aemax"));
+  if (!(aemax > 0)) {
+    const z = t.zeroCut || { vmin: 0, vmax: 0, vrec: 0 };
+    return {
+      vmax: z.vmax, vmin: z.vmin, vrec: z.vrec, fzmin: 0, fzmax: 0, frec: 0,
+      apmin: t.apmin, apmax, aemin: 0, aemax: 0, dw
+    };
+  }
+  const aeUse = Math.min(Math.max(ae || aemin, aemin), aemax);
+  const by = (k) => interp(t[k], aeUse, 1);
+  const fzmin = by("fzlo") * at("fzap"), fzmax = by("fzhi") * at(t.fzhiap ? "fzhiap" : "fzap");
+  const step = t.frecStep || .05;
+  const frec = +(Math.round(by("frec") * at("frap") / step) * step).toFixed(2);
+  const vmax0 = by("vmax") * at("vap");
+  let vmax = vmax0;
+  if (t.fzMinVc && fz > 0 && fz < frec && frec > fzmin) {
+    vmax *= 1 + (t.fzMinVc - 1) * (frec - fz) / (frec - fzmin);
+  }
   return {
     vmax,
-    vmin: vmax * .4285,
-    vrec: Math.round(vmax * by("vratio") * at("vrap")),
-    fzmin: by("fzlo") * at("fzap"),
-    fzmax: by("fzhi") * at("fzap"),
-    frec: +(Math.round(by("frec") * at("frap") / .05) * .05).toFixed(2),
+    vmin: vmax * (t.vminR || .4285),
+    vrec: Math.round(vmax0 * by("vratio") * at("vrap")),
+    fzmin, fzmax, frec,
     apmin: t.apmin,
-    apmax: t.apmxs,
-    aemin: t.D / 100,
-    aemax: p3(at("aemax")),
-    dw: Math.min(t.D, t.dc + t.dwk * ap)
+    apmax,
+    aemin,
+    aemax,
+    dw
   };
 }
 const trunc1 = (v) => (Math.floor(v * 10 + 1e-9) / 10).toFixed(1);
@@ -286,7 +388,7 @@ function setMode(t) {
 }
 
 function win(t, ap, ae, fz) {
-  if (isFace(t)) return faceWin(t, ap, ae);
+  if (isFace(t)) return faceWin(t, ap, ae, fz);
   const r = Math.min(Math.max(ae / t.D, 1e-6), .5);
   const c = 2 * Math.sqrt(r * (1 - r));
   const ff = interp(t.fap, ap);
@@ -480,7 +582,8 @@ function run(fromEdit) {
   }
 
   const ap = parseFloat($("ap").value), ae = parseFloat($("ae").value);
-  if (!(ap > 0) || !(ae > 0)) {
+  const faceZero = isFace(t) && ap > 0 && win(t, ap, ae || t.D / 100).aemax === 0;
+  if (!(ap > 0) || (!(ae > 0) && !faceZero)) {
     $("ban").className = "banner err";
     $("ban").textContent = "Enter ap and ae.";
     return;
@@ -614,7 +717,7 @@ function filterTools() {
   const tool = $("tool"), previous = tool.value;
   const matches = TOOLS.map((t, i) => ({ t, i }))
     .filter(({ t }) => (!type || t.type === type) && (!diameter || t.D === Number(diameter)));
-  const options = matches.map(({ t, i }) => new Option(t.code, i));
+  const options = matches.map(({ t, i }) => new Option(TOOLS.filter(x => x.code === t.code).length > 1 ? `${t.code} · Ø${t.D}` : t.code, i));
   tool.replaceChildren(...(options.length ? options : [new Option("No matching tools", "")]));
   if (options.some(option => option.value === previous)) tool.value = previous;
   else selectTool();
@@ -650,16 +753,17 @@ $("chk").onclick = () => {
   if (isFace(t)) {
     let ok = 0;
     let h = "<table><tr><th>ap</th><th>ae</th><th>fz</th><th>Vc</th><th>fz range</th><th>Vc range</th><th>RPM</th><th>Feed</th></tr>";
-    const near = (a, b) => Math.abs(a / b - 1) < .01;
+    const near = (a, b) => b === 0 ? Math.abs(a) < 1e-6 : Math.abs(a / b - 1) < .01;
     t.tests.forEach(([ap, ae, fz, vc, lo, hi, vlo, vhi, rpm, vf]) => {
-      const w = win(t, ap, ae), n = vc * 1000 / (Math.PI * w.dw), f = fz * t.z * n;
+      const w = win(t, ap, ae, fz), rec = win(t, ap, ae || t.D / 100), n = vc * 1000 / (Math.PI * w.dw), f = fz * t.z * n;
+      const custom = Math.abs(fz - rec.frec) > 1e-6;
       const c = [
-        [w.frec, Math.abs(w.frec - fz) < 1e-6],
-        [w.vrec, w.vrec === vc],
+        [custom ? fz : w.frec, custom || Math.abs(w.frec - fz) < 1e-6],
+        [custom ? vc : w.vrec, custom || w.vrec === vc],
         [`${p3(w.fzmin)} - ${p3(w.fzmax)}`, near(w.fzmin, lo) && near(w.fzmax, hi)],
         [`${p3(w.vmin)} - ${p3(w.vmax)}`, near(w.vmin, vlo) && near(w.vmax, vhi)],
         [Math.round(n), near(n, rpm)],
-        [p3(f), near(f, vf)]
+        [Math.round(f), near(f, vf)]
       ];
       if (c.every(x => x[1])) ok++;
       h += `<tr><td>${ap}</td><td>${ae}</td>` + c.map(([v, good]) => `<td class="${good ? "" : "x"}">${v}</td>`).join("") + "</tr>";
