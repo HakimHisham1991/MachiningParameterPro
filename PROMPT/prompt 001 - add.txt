@@ -1,0 +1,32 @@
+add 2 more dropdowns before the "Tool" dropdown.
+Find Tool Type
+Find Tool Diameter
+
+These are are the main filter for user to find any tool specs and cutting parameters.
+
+Populate this dropdown (Find Tool Type)
+Facemill
+Endmill
+Drill
+Reamer
+Tap
+
+
+
+
+Populate this dropdown (Find Tool Diameter)
+6
+8
+10
+12
+16
+
+
+For example, when user select these 2:
+Find Tool Type: Endmill
+Find Tool Diameter: 12
+
+In "Tool" will show only:
+JS720120D2R050.0Z6-HXT
+
+follow @revision-control.mdc rule

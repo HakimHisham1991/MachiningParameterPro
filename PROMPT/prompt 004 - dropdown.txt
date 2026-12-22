@@ -1,0 +1,12 @@
+in Find Tool Type dropdown,
+add number of tool exist
+example:
+Facemill (0)
+Endmill (3)
+Drill (1)
+
+
+
+
+
+

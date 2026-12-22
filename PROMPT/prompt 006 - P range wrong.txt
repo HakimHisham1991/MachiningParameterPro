@@ -1,0 +1,16 @@
+for any tooling, Stickout length  range ia wrong
+example:
+Tool
+SD205A-10.0-48-10R1-M
+[48 - 103]
+
+
+max should be = (OAL - 20mm)
+like this:
+[48 - 83]
+
+
+because logically 20 mm min should be clamped inside arbor/extension.
+
+
+

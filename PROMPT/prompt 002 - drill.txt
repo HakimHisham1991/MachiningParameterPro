@@ -1,0 +1,210 @@
+for this:
+
+Ø10
+
+
+add new data:
+
+
+Find Tool Type
+Drill
+
+Find Tool Diameter
+10
+
+Tool
+SD205A-10.0-48-10R1-M
+
+Material
+S12 Titanium, medium alloyed, (α+β)
+
+Operation
+Solid Drilling
+
+Stickout length, P (mm)
+40
+
+
+
+
+
+
+Family
+Seco Feedmax - Single Diameter Drills
+
+Cutting diameter, Ø
+10 mm
+
+Point angle
+140°
+
+Max ap (APMXS), CL
+26 mm
+
+Total length, OAL
+103 mm
+
+Coolant
+Emulsion
+
+
+
+
+
+
+
+Add cutting parameters data:
+
+Default:
+
+Adjust parameters
+Desired feed/rev[0.134 - 0.207]
+0.17
+mm/rev
+Desired cutting speed[30.3 - 60.4]
+50
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.17 mm/rev
+Cutting speed	50 m/min
+Coolant media	Emulsion 10%
+RPM	1592 rev/min
+Feed speed	271 mm/min
+Metal removal rate (Q)	21.2 cm³/min
+
+
+
+
+
+other data:
+
+
+Adjust parameters
+Desired feed/rev[0.134 - 0.207]
+.134
+mm/rev
+Desired cutting speed[30.3 - 60.4]
+50
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.134 mm/rev
+Cutting speed	50 m/min
+Coolant media	Emulsion 10%
+RPM	1592 rev/min
+Feed speed	213 mm/min
+Metal removal rate (Q)	16.7 cm³/min
+
+
+
+
+Adjust parameters
+Desired feed/rev[0.134 - 0.207]
+.134
+mm/rev
+Desired cutting speed[30.3 - 60.4]
+30.3
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.134 mm/rev
+Cutting speed	30.3 m/min
+Coolant media	Emulsion 10%
+RPM	964 rev/min
+Feed speed	129 mm/min
+Metal removal rate (Q)	10.1 cm³/min
+
+
+
+
+
+Adjust parameters
+Desired feed/rev[0.134 - 0.207]
+.134
+mm/rev
+Desired cutting speed[30.3 - 60.4]
+60.4
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.134 mm/rev
+Cutting speed	60.4 m/min
+Coolant media	Emulsion 10%
+RPM	1923 rev/min
+Feed speed	258 mm/min
+Metal removal rate (Q)	20.2 cm³/min
+
+
+
+
+
+
+Adjust parameters
+Desired feed/rev[0.134 - 0.207]
+.207
+mm/rev
+Desired cutting speed[30.3 - 60.4]
+30.3
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.207 mm/rev
+Cutting speed	30.3 m/min
+Coolant media	Emulsion 10%
+RPM	964 rev/min
+Feed speed	200 mm/min
+Metal removal rate (Q)	15.6 cm³/min
+
+
+
+
+
+
+Adjust parameters
+Desired feed/rev[0.134 - 0.207]
+.207
+mm/rev
+Desired cutting speed[30.3 - 60.4]
+60.4
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.207 mm/rev
+Cutting speed	60.4 m/min
+Coolant media	Emulsion 10%
+RPM	1923 rev/min
+Feed speed	398 mm/min
+Metal removal rate (Q)	31.2 cm³/min
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

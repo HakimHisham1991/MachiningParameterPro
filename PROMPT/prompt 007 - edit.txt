@@ -1,0 +1,26 @@
+1. 
+change this:
+Example cutting data for titanium. Verify tool, material and machine limits before machining.
+
+to this:
+Cutting parameter data advisor for CAM.
+
+
+2.
+remove this:
+Example data for Seco Feedmax drills in titanium. No chatter, tool strength or collision checks.
+
+
+
+3.
+remove this row from web app.
+i dont need it:
+Coolant
+Emulsion
+
+
+4.
+remove this row from web app:
+Data status
+Provisional (scaled from Ø12)
+do i still need this row? because 100% data already verified, compared with seco website correct?

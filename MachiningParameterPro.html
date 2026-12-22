@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MachiningParameterPro</title>
+  <meta name="version" content="0.4.0">
+  <meta name="claude:search" content="MachiningParameterPro is a CAM cutting parameter advisor for titanium. Filter tools by type and diameter, then get valid ranges and recommended speed, feed, rpm, and removal rate for side milling, face milling or solid drilling.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="stylesheet" href="MachiningParameterPro.css">
+</head>
+<body>
+  <header>
+    <span class="tags" id="tags">METRIC</span>
+    <h1>MachiningParameterPro</h1>
+    <p>Cutting parameter data advisor for CAM.</p>
+  </header>
+
+  <main>
+    <div class="col">
+      <section>
+        <h2>Tool and material</h2>
+
+        <div class="f">
+          <label for="toolType">Find Tool Type</label>
+          <select id="toolType">
+            <option value="">All types</option>
+            <option value="Facemill">Facemill</option>
+            <option value="Endmill">Endmill</option>
+            <option value="Drill">Drill</option>
+            <option value="Reamer">Reamer</option>
+            <option value="Tap">Tap</option>
+          </select>
+        </div>
+
+        <div class="f">
+          <label for="toolDiameter">Find Tool Diameter</label>
+          <select id="toolDiameter">
+            <option value="">All diameters (mm)</option>
+            <option>6</option>
+            <option>8</option>
+            <option>10</option>
+            <option>12</option>
+            <option>16</option>
+            <option>52</option>
+          </select>
+        </div>
+
+        <div class="f">
+          <label for="tool">Tool</label>
+          <select id="tool"></select>
+        </div>
+
+        <div class="f">
+          <label for="holder">Holder</label>
+          <select id="holder" disabled></select>
+        </div>
+
+        <div class="f">
+          <label for="mat">Material</label>
+          <select id="mat"></select>
+        </div>
+
+        <div class="f">
+          <label for="op">Operation</label>
+          <select id="op"></select>
+        </div>
+
+        <div id="info"></div>
+
+        <div class="f">
+          <label for="pst">Stickout length, P (mm)<small id="rp"></small></label>
+          <input type="number" id="pst" step="any">
+          <div class="msg" id="mp"></div>
+          <small class="hint">Setup input. Maximum is OAL minus 20 mm, the minimum length clamped in the arbor or extension. Does not affect cutting data yet.</small>
+        </div>
+
+        <h2 class="machine-limits">Machine limits</h2>
+        <div class="f">
+          <label for="mrpm">Maximum rpm</label>
+          <input type="number" id="mrpm" value="12000">
+        </div>
+        <div class="f">
+          <label for="mfeed">Maximum feed (mm/min)</label>
+          <input type="number" id="mfeed" value="8000">
+        </div>
+      </section>
+
+      <section>
+        <h2>Tool preview</h2>
+        <div id="prev"></div>
+      </section>
+    </div>
+
+    <section>
+      <h2>Adjust parameters</h2>
+      <div class="f mill-only">
+        <label for="ap">Desired depth of cut (ap), mm<small id="rap"></small></label>
+        <input type="number" id="ap" value="13" step="any">
+        <div class="msg" id="map"></div>
+      </div>
+      <div class="f mill-only">
+        <label for="ae">Desired radial engagement (ae), mm<small id="rae"></small></label>
+        <input type="number" id="ae" value="5" step="any">
+        <div class="msg" id="mae"></div>
+      </div>
+      <div class="f">
+        <label for="fz"><span id="lfz">Desired feed/tooth, mm/tooth</span><small id="rfz"></small></label>
+        <input type="number" id="fz" step="any">
+        <div class="msg" id="mfz"></div>
+      </div>
+      <div class="f">
+        <label for="vc">Desired cutting speed, m/min<small id="rvc"></small></label>
+        <input type="number" id="vc" step="any">
+        <div class="msg" id="mvc"></div>
+      </div>
+      <button id="reset">Reset to defaults</button>
+    </section>
+
+    <section>
+      <h2>Calculated conditions</h2>
+      <div id="ban" class="banner ok"></div>
+      <div class="big">
+        <div><span>SPINDLE / RPM</span><b id="orpm">-</b></div>
+        <div><span>FEED / MM/MIN</span><b id="ofeed">-</b></div>
+      </div>
+      <div class="acc" id="o1"></div>
+      <pre id="res"></pre>
+      <div class="note" id="note">Example data for Seco tools in titanium. No chatter, tool strength or collision checks.</div>
+      <div class="row actions"><button id="chk">Compare with Seco test rows</button></div>
+      <div class="sc" id="sc"></div>
+    </section>
+  </main>
+
+  <script src="MachiningParameterPro.js"></script>
+</body>
+</html>

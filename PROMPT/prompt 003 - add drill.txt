@@ -1,0 +1,311 @@
+
+add new data for Ø8:
+
+Find Tool Type
+Drill
+
+Find Tool Diameter
+8
+
+Tool
+SD205A-8.0-42-8R1-M
+
+Material
+S12 Titanium, medium alloyed, (α+β)
+
+Operation
+Solid Drilling
+
+Stickout length, P (mm)
+50
+
+
+
+
+
+
+Family
+Seco Feedmax - Single Diameter Drills
+
+Cutting diameter, Ø
+8 mm
+
+Point angle
+140°
+
+Max ap (APMXS), CL
+42 mm
+
+Total length, OAL
+91 mm
+
+Coolant
+Emulsion
+
+
+
+
+
+
+
+Add cutting parameters data:
+
+Ø8 Default:
+Adjust parameters
+Desired feed/rev[0.115 - 0.178]
+0.14
+mm/rev
+Desired cutting speed[29.6 - 59]
+49
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.14 mm/rev
+Cutting speed	49 m/min
+Coolant media	Emulsion 10%
+RPM	1950 rev/min
+Feed speed	273 mm/min
+Metal removal rate (Q)	13.7 cm³/min
+
+
+Ø8 limit:
+
+Adjust parameters
+Desired feed/rev[0.115 - 0.178]
+0.115
+mm/rev
+Desired cutting speed[29.6 - 59]
+29.6
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.115 mm/rev
+Cutting speed	29.6 m/min
+Coolant media	Emulsion 10%
+RPM	1178 rev/min
+Feed speed	135 mm/min
+Metal removal rate (Q)	6.80 cm³/min
+
+
+
+Adjust parameters
+Desired feed/rev[0.115 - 0.178]
+0.115
+mm/rev
+Desired cutting speed[29.6 - 59]
+59
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.115 mm/rev
+Cutting speed	59 m/min
+Coolant media	Emulsion 10%
+RPM	2348 rev/min
+Feed speed	270 mm/min
+Metal removal rate (Q)	13.5 cm³/min
+
+
+
+
+
+Adjust parameters
+Desired feed/rev[0.115 - 0.178]
+0.178
+mm/rev
+Desired cutting speed[29.6 - 59]
+59
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.178 mm/rev
+Cutting speed	59 m/min
+Coolant media	Emulsion 10%
+RPM	2348 rev/min
+Feed speed	418 mm/min
+Metal removal rate (Q)	21 cm³/min
+
+
+
+
+Adjust parameters
+Desired feed/rev[0.115 - 0.178]
+0.178
+mm/rev
+Desired cutting speed[29.6 - 59]
+29.6
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.178 mm/rev
+Cutting speed	29.6 m/min
+Coolant media	Emulsion 10%
+RPM	1178 rev/min
+Feed speed	210 mm/min
+Metal removal rate (Q)	10.5 cm³/min
+
+
+
+
+
+
+
+
+add new data for Ø12:
+
+Find Tool Type
+Drill
+
+Find Tool Diameter
+12
+
+Tool
+SD205A-12.0-56-12R1-M
+
+
+Material
+S12 Titanium, medium alloyed, (α+β)
+
+Operation
+Solid Drilling
+
+Stickout length, P (mm)
+75
+
+
+
+
+
+
+Family
+Seco Feedmax - Single Diameter Drills
+
+Cutting diameter, Ø
+12 mm
+
+Point angle
+140°
+
+Max ap (APMXS), CL
+56 mm
+
+Total length, OAL
+118 mm
+
+Coolant
+Emulsion
+
+
+Ø12 default:
+Adjust parameters
+Desired feed/rev[0.152 - 0.237]
+0.19
+mm/rev
+Desired cutting speed[30.5 - 60.9]
+50
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.19 mm/rev
+Cutting speed	50 m/min
+Coolant media	Emulsion 10%
+RPM	1326 rev/min
+Feed speed	252 mm/min
+Metal removal rate (Q)	28.5 cm³/min
+
+
+
+
+Ø12 limits:
+
+Adjust parameters
+Desired feed/rev[0.152 - 0.237]
+0.152
+mm/rev
+Desired cutting speed[30.5 - 60.9]
+30.5
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.152 mm/rev
+Cutting speed	30.5 m/min
+Coolant media	Emulsion 10%
+RPM	809 rev/min
+Feed speed	123 mm/min
+Metal removal rate (Q)	13.9 cm³/min
+
+
+
+Adjust parameters
+Desired feed/rev[0.152 - 0.237]
+0.152
+mm/rev
+Desired cutting speed[30.5 - 60.9]
+60.9
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.152 mm/rev
+Cutting speed	60.9 m/min
+Coolant media	Emulsion 10%
+RPM	1615 rev/min
+Feed speed	246 mm/min
+Metal removal rate (Q)	27.7 cm³/min
+
+
+
+
+Adjust parameters
+Desired feed/rev[0.152 - 0.237]
+0.237
+mm/rev
+Desired cutting speed[30.5 - 60.9]
+60.9
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.237 mm/rev
+Cutting speed	60.9 m/min
+Coolant media	Emulsion 10%
+RPM	1615 rev/min
+Feed speed	383 mm/min
+Metal removal rate (Q)	43.2 cm³/min
+
+
+Adjust parameters
+Desired feed/rev[0.152 - 0.237]
+0.237
+mm/rev
+Desired cutting speed[30.5 - 60.9]
+30.5
+m/min
+ Recalculate
+
+ Reset
+Cutting data results
+Feed/rev	0.237 mm/rev
+Cutting speed	30.5 m/min
+Coolant media	Emulsion 10%
+RPM	809 rev/min
+Feed speed	192 mm/min
+Metal removal rate (Q)	21.6 cm³/min
+
+
+
